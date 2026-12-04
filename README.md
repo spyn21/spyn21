@@ -12,9 +12,9 @@
   <a href="https://linkedin.com/in/bhukya-naresh-440291223">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
   </a>
-  <a href="mailto:bhukyanaresh983@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail" />
-  </a>
+ <a href="https://mail.google.com/mail/?view=cm&fs=1&to=bhukyanaresh983@gmail.com">
+  <img src="https://img.shields.io/badge/Gmail-Contact-red?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+</a>
 </p>
 
 ---
