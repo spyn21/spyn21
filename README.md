@@ -22,11 +22,11 @@
 ## 👨‍💻 About Me
 
 - 🎓 BS-MS graduate in Mathematics and Computing from **IIT Roorkee (2021–2026)**.
-- 🤖 Focused on **AI Engineering, Generative AI, LLM applications, and Agentic AI systems**.
-- 🧠 Experienced in building **RAG pipelines, intelligent agents, semantic search, and vector database integrations**.
-- ⚙️ Interested in developing scalable AI applications using **Python, FastAPI, Flask, and REST APIs**.
-- 💼 Former Frontend Developer Intern at **UPNYX**, with experience in React.js, Redux Toolkit, and API integration.
-- 🚀 Interested in building practical AI solutions and exploring production-ready LLM systems.
+- 🤖 Focused on **AI Engineering, Generative AI, LLMs, and Agentic AI systems**.
+- 🧠 Experienced in building RAG pipelines, intelligent agents, semantic search, and vector database integrations.
+- ⚙️ Skilled in developing AI applications using Python, FastAPI, Flask, and REST APIs.
+- 💼 Former Frontend Developer Intern at UPNYX, with experience in React.js, Redux Toolkit, and API integration.
+- 🚀 Passionate about building practical AI solutions and scalable intelligent applications.
 
 ---
 
@@ -52,13 +52,13 @@ Retrieval-Augmented Generation (RAG) · Pinecone · PostgreSQL pgvector · Sente
 <br/>
 FastAPI · Flask · Node.js · Express.js · REST APIs · Prisma
 
-**Databases & Tools**
-<br/>
-PostgreSQL · MongoDB · MySQL · Docker · Git · GitHub Actions · Linux
-
 **Machine Learning Libraries**
 <br/>
 Scikit-learn · TensorFlow · PyTorch · Pandas · NumPy
+
+**Databases & Tools**
+<br/>
+PostgreSQL · MongoDB · MySQL · Docker · Git · GitHub Actions · Linux
 
 ---
 
@@ -66,53 +66,53 @@ Scikit-learn · TensorFlow · PyTorch · Pandas · NumPy
 
 ### 1. Adaptive RAG Agent with Real-Time Search
 
-[Repository](https://github.com/spyn21/Adaptive-RAG-Agent-with-Real-Time-Search)
+[🔗 GitHub Repository](https://github.com/spyn21/Adaptive-RAG-Agent-with-Real-Time-Search)
 
 - Built a hybrid AI agent combining knowledge-base retrieval and real-time web search.
 - Implemented intelligent query routing and retrieval evaluation using LangGraph.
 - Integrated Pinecone, Groq LLM, Tavily Search API, and FastAPI.
 
-**Tech:** Python · LangGraph · LangChain · FastAPI · Pinecone · Groq · Tavily
+**Tech Stack:** Python · LangGraph · LangChain · FastAPI · Pinecone · Groq · Tavily
 
 ### 2. Medical Assistant – RAG-Based Healthcare Chatbot
 
-[Repository](https://github.com/spyn21/AI-Powered-Medical-Query-Assistant-RAG)
+[🔗 GitHub Repository](https://github.com/spyn21/AI-Powered-Medical-Query-Assistant-RAG)
 
 - Developed a Flask-based medical chatbot using Retrieval-Augmented Generation.
 - Implemented document chunking, Sentence Transformer embeddings, and Pinecone vector search.
 - Integrated OpenAI GPT-4o-mini for context-aware response generation.
 
-**Tech:** Python · Flask · LangChain · OpenAI · Pinecone · RAG
+**Tech Stack:** Python · Flask · LangChain · OpenAI · Pinecone · RAG
 
 ### 3. AI Interview – Resume-Aware Interview Platform
 
-[Repository](https://github.com/spyn21/AI-Powered-Technical-Interview-Platform)
+[🔗 GitHub Repository](https://github.com/spyn21/AI-Powered-Technical-Interview-Platform)
 
 - Developed a full-stack AI interview platform with automated interview feedback.
 - Built REST APIs for interview sessions, transcript storage, and feedback generation.
 - Implemented resume-aware question retrieval using OpenAI embeddings and PostgreSQL pgvector.
 
-**Tech:** React · TypeScript · Node.js · Express · PostgreSQL · Prisma · OpenAI · Gemini
+**Tech Stack:** React · TypeScript · Node.js · Express · PostgreSQL · Prisma · OpenAI · Gemini
 
 ### 4. FieldCapture – Intelligent Property Inspection System
 
-[Repository](https://github.com/spyn21/Assignment_cozmo)
+[🔗 GitHub Repository](https://github.com/spyn21/Assignment_cozmo)
 
 - Developed an Android application integrating Meta Wearables DAT and Mock Device Kit.
 - Implemented voice-driven property inspection workflows and structured evidence capture.
 - Integrated ML Kit OCR to extract appliance information from captured images.
 
-**Tech:** Android · Kotlin · Meta Wearables DAT · ML Kit OCR
+**Tech Stack:** Android · Kotlin · Meta Wearables DAT · ML Kit OCR
 
-### 5. AI-Powered Payment Collection Agent
+### 5. Payment Collection Agent – Secure Conversational Workflow
 
-[Repository](https://github.com/spyn21/Prodigal_Assignment)
+[🔗 GitHub Repository](https://github.com/spyn21/Prodigal_Assignment)
 
 - Designed a conversational payment collection workflow using Python.
 - Implemented deterministic state management, identity verification, and payment validation.
 - Added transaction safeguards, API error handling, and adversarial security testing.
 
-**Tech:** Python · Agent Architecture · State Management · REST APIs · Security Testing
+**Tech Stack:** Python · Agent Architecture · State Management · REST APIs · Security Testing
 
 ---
 
