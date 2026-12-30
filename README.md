@@ -76,7 +76,7 @@ PostgreSQL · MongoDB · MySQL · Docker · Git · GitHub Actions · Linux
 
 ### 2. Medical Assistant – RAG-Based Healthcare Chatbot
 
-[🔗 GitHub Repository](https://github.com/spyn21/Medical_Assistant-RAG-Based_Healthcare_Chatbot.)
+[🔗 GitHub Repository](https://github.com/spyn21/Medical_Assistant-RAG-Based_Healthcare_Chatbot)
 
 - Developed a Flask-based medical chatbot using Retrieval-Augmented Generation.
 - Implemented document chunking, Sentence Transformer embeddings, and Pinecone vector search.
