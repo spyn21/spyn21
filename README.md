@@ -66,7 +66,7 @@ PostgreSQL · MongoDB · MySQL · Docker · Git · GitHub Actions · Linux
 
 ### 1. Adaptive RAG Agent with Real-Time Search
 
-[🔗 GitHub Repository](https://github.com/spyn21/Adaptive-RAG-Agent-with-Real-Time-Search)
+[🔗 GitHub Repository](https://github.com/spyn21/Adaptive-RAG-Agent-with-Real-Time-Search.)
 
 - Built a hybrid AI agent combining knowledge-base retrieval and real-time web search.
 - Implemented intelligent query routing and retrieval evaluation using LangGraph.
